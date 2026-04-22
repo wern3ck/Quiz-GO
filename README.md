@@ -1,8 +1,5 @@
 # 🧠 Quiz de Tecnologia 
 
-![Go](https://img.shields.io/badge/Go-1.21+-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-
-
 > Projeto desenvolvido como **primeiro contato com a linguagem Go**, explorando os principais comandos e conceitos da linguagem por meio de um quiz interativo sobre tecnologia.
 
 ---
@@ -46,6 +43,7 @@ Projeto-GO/
 ├── main.go       # Arquivo principal com toda a lógica do jogo
 ├── quiz.csv      # Banco de perguntas e respostas
 └── go.mod        # Módulo Go do projeto
+└── README.md       # Descrição do Projeto
 ```
 
 ---
@@ -88,6 +86,3 @@ go run main.go
 
 ---
 
-## 📝 Licença
-
-Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
