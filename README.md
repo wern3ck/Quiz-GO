@@ -1,8 +1,7 @@
-# 🧠 Quiz de Tecnologia — Primeiro Contato com Go
+# 🧠 Quiz de Tecnologia 
 
 ![Go](https://img.shields.io/badge/Go-1.21+-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Concluído-brightgreen?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
+
 
 > Projeto desenvolvido como **primeiro contato com a linguagem Go**, explorando os principais comandos e conceitos da linguagem por meio de um quiz interativo sobre tecnologia.
 
@@ -53,10 +52,6 @@ Projeto-GO/
 
 ## 🚀 Como Executar
 
-### Pré-requisitos
-
-- [Go](https://golang.org/dl/) instalado (versão 1.18 ou superior)
-
 ### Passo a passo
 
 ```bash
@@ -90,14 +85,6 @@ go run main.go
 
 - **[Go (Golang)](https://golang.org/)** — Linguagem principal
 - **CSV** — Armazenamento das perguntas do quiz
-
----
-
-## 👨‍💻 Autor
-
-Feito com 💙 por **Lucas**
-
-[![GitHub](https://img.shields.io/badge/GitHub-seu--usuario-181717?style=flat&logo=github)](https://github.com/seu-usuario)
 
 ---
 
